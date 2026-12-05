@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayala Kenzhebay</title>
+<meta name="description" content="">
+<link rel="stylesheet" href="assets/css/style.css?v=6">
+</head>
+<body>
+<div id="preloader" role="status"><div class="pl-num"><span id="plNum">0</span>%</div><button id="plSkip" data-i18n="pl_skip"></button></div>
+<header class="nav">
+ <a class="logo" href="#top" data-i18n="name"></a>
+ <button id="burger" data-i18n-alt="alt_menu" aria-expanded="false">☰</button>
+ <nav id="menu">
+  <a href="#about" data-i18n="n_about"></a><a href="#education" data-i18n="n_edu"></a><a href="#interests" data-i18n="n_int"></a><a href="#projects" data-i18n="n_proj"></a><a href="#vision" data-i18n="n_vis"></a><a href="#contact" data-i18n="n_con"></a>
+ </nav>
+ <div class="tools"><div class="lang" role="group" aria-label="Language"><button data-lang="kk">KZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+ <button id="motionBtn" aria-pressed="false" data-i18n="reduce"></button></div>
+</header>
+<main id="top">
+<section class="hero"><div class="deco" aria-hidden="true"><span>✨</span><span>🌙</span><span>⭐</span><span>🌊</span><span>💫</span><span>🐋</span></div>
+ <div class="hero-in">
+  <div><h1 class="name" id="heroName"></h1><p class="role" data-i18n="hero_role"></p><p class="lead" data-i18n="hero_text"></p>
+  <p class="cta"><a class="btn" href="#projects" data-i18n="cta_proj"></a><a class="btn ghost" href="#vision" data-i18n="cta_vis"></a><a class="btn ghost" href="https://github.com/kenzhebayayala" target="_blank" rel="noopener">GitHub</a></p></div>
+  <div class="orb float" id="portrait"><svg viewBox="0 0 200 200" role="img" data-i18n-alt="alt_portrait"><circle cx="100" cy="100" r="98" fill="#0f4c81"/><circle cx="100" cy="78" r="30" fill="#9cc9ff"/><path d="M40 170c8-38 36-52 60-52s52 14 60 52z" fill="#9cc9ff"/></svg></div>
+ </div>
+</section>
+<div class="band-about" id="bandAbout">
+<section id="about" class="sec"><div class="deco" aria-hidden="true"><span>🌿</span><span>✨</span><span>🌱</span><span>💫</span></div><h2 data-i18n="about_t"></h2><p class="wide" data-i18n="about_p"></p></section>
+<section id="education" class="sec"><div class="deco" aria-hidden="true"><span>📚</span><span>⭐</span><span>🎓</span><span>✏️</span><span>🌿</span><span>✨</span></div>
+ <h2 data-i18n="edu_t"></h2>
+ <div class="edu" id="eduBox">
+  <svg class="whale" viewBox="0 0 220 90" role="img" data-i18n-alt="alt_whale"><path d="M10 50c40-40 120-40 160 0 14-18 30-22 40-20-4 10-10 20-18 26 8 6 14 14 18 24-14 2-28-4-40-18-40 30-120 30-160-12z" fill="#4aa3ff"/><circle cx="50" cy="48" r="3" fill="#0b1220"/></svg>
+  <article class="box school"><h3 data-i18n="school_n"></h3><p data-i18n="school_d"></p></article>
+  <article class="box uni"><h3 data-i18n="uni_n"></h3><p data-i18n="uni_d"></p></article>
+ </div>
+ <div class="grid2"><article class="box"><h3 data-i18n="c1_t"></h3><p data-i18n="c1_p"></p></article><article class="box"><h3 data-i18n="c2_t"></h3><p data-i18n="c2_p"></p></article></div>
+ <h3 class="sub" data-i18n="subj_t"></h3>
+ <ul class="subj"><li class="reveal" data-i18n="s1"></li><li class="reveal" data-i18n="s2"></li><li class="reveal" data-i18n="s3"></li><li class="reveal" data-i18n="s4"></li></ul>
+</section>
+</div>
+<section id="interests" class="sec wideSec"><div class="deco" aria-hidden="true"><span>🌊</span><span>🐋</span><span>🚀</span><span>📚</span><span>🎸</span><span>🏔️</span></div><h2 data-i18n="int_t"></h2>
+ <div class="car" aria-roledescription="carousel"><button id="prev" data-i18n-alt="alt_prev">←</button>
+  <div class="slides" id="slides" aria-live="polite" tabindex="0"><div class="fx" id="fx" aria-hidden="true"></div><div class="photos" id="photos"></div><h3 id="slideTitle"></h3><p id="slideDesc"></p></div>
+ <button id="next" data-i18n-alt="alt_next">→</button></div><p class="dots" id="dots"></p>
+</section>
+<section id="projects" class="sec wideSec"><div class="deco" aria-hidden="true"><span>💻</span><span>✨</span><span>🚀</span><span>⭐</span><span>🧠</span><span>💫</span></div><h2 data-i18n="proj_t"></h2><button id="pauseBtn" class="btn ghost" aria-pressed="false" data-i18n="pause"></button>
+ <div class="rows">
+  <div class="row"><div class="track"><div class="tile" data-i18n="p1" tabindex="0"></div><div class="tile" data-i18n="p2" tabindex="0"></div><div class="tile" data-i18n="p3" tabindex="0"></div><div class="tile" data-i18n="p4" tabindex="0"></div></div></div>
+  <div class="row rev"><div class="track"><div class="tile" data-i18n="k1" tabindex="0"></div><div class="tile" data-i18n="k2" tabindex="0"></div><div class="tile" data-i18n="k3" tabindex="0"></div><div class="tile" data-i18n="k4" tabindex="0"></div></div></div>
+  <div class="row"><div class="track"><div class="tile" data-i18n="m1" tabindex="0"></div><div class="tile" data-i18n="m2" tabindex="0"></div><div class="tile" data-i18n="m3" tabindex="0"></div><div class="tile" data-i18n="m4" tabindex="0"></div></div></div>
+ </div>
+</section>
+<section id="vision" class="sec"><div class="deco" aria-hidden="true"><span>🚀</span><span>🌙</span><span>⭐</span><span>🪐</span><span>✨</span><span>💫</span></div><h2 data-i18n="vis_t"></h2>
+ <ol class="road" id="road"><span class="star" id="star" aria-hidden="true">✦</span>
+  <li data-i18n="v1"></li><li data-i18n="v2"></li><li data-i18n="v3"></li><li data-i18n="v4"></li></ol>
+</section>
+<section id="contact" class="sec"><div class="deco" aria-hidden="true"><span>💌</span><span>✨</span><span>⭐</span><span>🌊</span><span>💫</span><span>🌙</span></div><h2 data-i18n="con_t"></h2>
+ <p class="reveal"><a class="btn" href="https://github.com/kenzhebayayala" target="_blank" rel="noopener">GitHub</a></p>
+ <form id="form" class="reveal" novalidate>
+  <label><span data-i18n="f_name"></span><input id="fName" maxlength="80" autocomplete="name"></label><small class="err" id="eName"></small>
+  <label><span data-i18n="f_email"></span><input id="fEmail" type="email" maxlength="120" autocomplete="email"></label><small class="err" id="eEmail"></small>
+  <label><span data-i18n="f_msg"></span><textarea id="fMsg" rows="4" maxlength="1000"></textarea></label><small class="err" id="eMsg"></small>
+  <button class="btn" type="submit" data-i18n="f_send"></button><p id="ok" class="ok" role="status"></p>
+ </form>
+ <div class="box reveal" id="privacy"><h3 data-i18n="pv_t"></h3><p data-i18n="pv_p"></p></div>
+</section>
+</main>
+<footer><span data-i18n="foot"></span> · <a href="#privacy" data-i18n="pv_t"></a></footer>
+<script src="assets/js/translations.js?v=6"></script>
+<script src="assets/js/main.js?v=6"></script>
+</body>
+</html>
